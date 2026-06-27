@@ -1,0 +1,6 @@
+model/hf_cache
+__pycache__
+*.csv
+*.jsonl
+*.jsonl.gz
+.DS_Store
