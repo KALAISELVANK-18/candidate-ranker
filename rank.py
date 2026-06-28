@@ -162,8 +162,10 @@ def run_pipeline(candidates_path, output_path):
         neural_scores = reranker.re_score([r["candidate"] for r in top_for_rerank])
         
         for i, r in enumerate(top_for_rerank):
-            # Replace the TF-IDF semantic score with the powerful neural score
-            r["scores"]["semantic"] = neural_scores[i]
+            # Blend TF-IDF (keyword precision) with neural (semantic depth)
+            # TF-IDF catches exact matches; neural catches meaning similarity
+            tfidf_score = r["scores"]["semantic"]  # original TF-IDF+BM25 score
+            r["scores"]["semantic"] = 0.3 * tfidf_score + 0.7 * neural_scores[i]
             # Recompute composite score
             r["composite"] = sum(
                 r["scores"][dim] * weight
