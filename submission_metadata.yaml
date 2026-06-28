@@ -1,0 +1,73 @@
+# Redrob Hackathon — Submission Metadata
+
+# ============================================================================
+# Team identity
+# ============================================================================
+team_name: "Antigravity Engineers"  # Change this to whatever team name you prefer
+
+primary_contact:
+  name: "Kalaiselvan"
+  email: "kalaiselvan@example.com"   
+  phone: "+91-XXXXXXXXXX"        
+
+team_members:
+  - name: "Kalaiselvan"
+    email: "kalaiselvan@example.com"
+    role: "AI Architect"          
+
+# ============================================================================
+# Code and reproducibility
+# ============================================================================
+github_repo: "https://github.com/KALAISELVANK-18/candidate-ranker"
+
+sandbox_link: "See Dockerfile in repository for local sandbox execution."
+
+reproduce_command: "python rank.py --candidates ./candidates.jsonl --out ./submission.csv"
+
+# ============================================================================
+# Compute environment
+# ============================================================================
+compute:
+  platform: "MacBook Pro M-Series"
+  cpu_cores: 8
+  ram_gb: 16
+  python_version: "3.10"
+  os: "macOS"
+  uses_gpu_for_inference: false
+  has_network_during_ranking: false
+  pre_computation_required: false
+  pre_computation_time_minutes: 0
+
+# ============================================================================
+# AI tools declaration
+# ============================================================================
+ai_tools_used:
+  - "Claude"
+  - "Gemini"
+
+ai_usage_summary: |
+  Used LLMs purely for system architecture discussion, code generation, and README documentation. 
+  No candidate data was ever fed into any LLM (API or local). The entire ranking pipeline uses 
+  100% deterministic algorithms, local Sentence-Transformer neural networks, and classical Information Retrieval (TF-IDF).
+
+# ============================================================================
+# Approach summary
+# ============================================================================
+methodology_summary: |
+  A 4-Stage Multi-Dimensional Hybrid Pipeline. 
+  1. Honeypot Detection (10 statistical anomaly checks).
+  2. Hard Filters (Experience boundaries, non-tech title drops).
+  3. Feature Engineering & Lexical Search (TF-IDF/BM25) on the surviving 73K candidates.
+  4. Deep Semantic Re-Ranking (all-MiniLM-L6-v2) on the Top 2000.
+  Decisions are explained using a deterministic natural language generator.
+  Runtime: ~74 seconds on CPU, zero API calls.
+
+# ============================================================================
+# Declarations
+# ============================================================================
+declarations:
+  read_submission_spec: true
+  code_is_original_work: true
+  no_collusion: true
+  honeypot_check_done: true
+  reproduction_tested: true
