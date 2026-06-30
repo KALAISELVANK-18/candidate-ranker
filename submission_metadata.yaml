@@ -1,18 +1,14 @@
 # Redrob Hackathon — Submission Metadata
 
-# ============================================================================
-# Team identity
-# ============================================================================
-team_name: "Antigravity Engineers"  # Change this to whatever team name you prefer
 
 primary_contact:
-  name: "Kalaiselvan"
-  email: "kalaiselvan@example.com"   
-  phone: "+91-XXXXXXXXXX"        
+  name: "Kalaiselvan K"
+  email: "kalaikgm18@gmail.com"   
+  phone: "+91-9489209842"        
 
 team_members:
-  - name: "Kalaiselvan"
-    email: "kalaiselvan@example.com"
+  - name: "Kalaiselvan K"
+    email: "kalaikgm18@gmail.com"
     role: "AI Architect"          
 
 # ============================================================================
@@ -57,7 +53,7 @@ methodology_summary: |
   A 4-Stage Multi-Dimensional Hybrid Pipeline. 
   1. Honeypot Detection (10 statistical anomaly checks).
   2. Hard Filters (Experience boundaries, non-tech title drops).
-  3. Feature Engineering & Lexical Search (TF-IDF/BM25) on the surviving 73K candidates.
+  3. Feature Engineering & Lexical Search (TF-IDF/BM25) on the surviving candidates.
   4. Deep Semantic Re-Ranking (all-MiniLM-L6-v2) on the Top 2000.
   Decisions are explained using a deterministic natural language generator.
   Runtime: ~74 seconds on CPU, zero API calls.
